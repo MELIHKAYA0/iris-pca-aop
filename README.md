@@ -79,7 +79,7 @@ iris-pca-aop/
 Projeyi bilgisayarınızda çalıştırmak için **Java 21** kurulu olması yeterlidir (Maven Wrapper proje içindedir):
 
 ```bash
-git clone [https://github.com/MELIHKAYA0/iris-pca-aop.git](https://github.com/MELIHKAYA0/iris-pca-aop.git)
+git clone https://github.com/MELIHKAYA0/iris-pca-aop.git
 cd iris-pca-aop
 ```
 
